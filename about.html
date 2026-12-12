@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>من نحن | زهور كاردنيا</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <p class="logo">✿ زهور كاردنيا</p>
+    <nav aria-label="القائمة الرئيسية">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html" class="active" aria-current="page">من نحن</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>من نحن</h1>
+        <p>كاردنيا محل زهور في منطقة الكرادة ببغداد.</p>
+        <p>رسالتنا أن نساعدكم على التعبير عن مشاعركم بالورد.</p>
+      </div>
+      <img src="images/shop.svg" alt="رسم لواجهة محل زهور أمامها أصص ورد">
+    </section>
+
+    <section id="packages">
+      <h2>باقاتنا</h2>
+      <ul class="packages">
+        <li>باقة المحبة: ورد أحمر</li>
+        <li>باقة التخرج: ورد منوع مع بطاقة تهنئة</li>
+        <li>باقة المناسبات: باقة كبيرة مع تغليف فاخر</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>اختر باقة هديتك</h2>
+      <label for="package">الباقة</label>
+      <select id="package">
+        <option value="">-- اختر --</option>
+        <option value="15000">باقة المحبة</option>
+        <option value="25000">باقة التخرج</option>
+        <option value="40000">باقة المناسبات</option>
+      </select>
+      <p id="price" class="result" aria-live="polite"></p>
+      <p class="note">الأسعار تجريبية لأغراض المشروع.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>زهور كاردنيا - بغداد، الكرادة | يومياً من 8 ص إلى 9 م</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
