@@ -7,12 +7,4 @@
 <path d="M165 230H235L227 248H173Z" fill="#1f4d3a"/>
 </svg>
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
-<rect width="400" height="320" rx="16" fill="#e6f0ea"/>
-<rect x="60" y="80" width="280" height="200" fill="#fff8fa" stroke="#1f4d3a" stroke-width="5"/>
-<path d="M45 80L75 45H325L355 80Z" fill="#a8325a"/>
-<rect x="90" y="120" width="110" height="90" fill="#cfe4f2" stroke="#1f4d3a" stroke-width="4"/>
-<rect x="240" y="140" width="70" height="140" fill="#1f4d3a"/>
-<g fill="#c98a5e"><path d="M85 240H125L118 280H92Z"/><path d="M160 240H200L193 280H167Z"/></g>
-<g fill="#a8325a"><circle cx="95" cy="232" r="13"/><circle cx="115" cy="225" r="13"/><circle cx="170" cy="228" r="13"/><circle cx="190" cy="234" r="13"/></g>
-</svg>
+
